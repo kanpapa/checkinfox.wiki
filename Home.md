@@ -1,0 +1,20 @@
+Welcome to the checkinfox wiki!
+
+Firefox OSでFoursquareにチェックインしたい
+http://kanpapa.com/today/2015/01/fx0-foursquere-swarm.html
+
+Problem
+* 古いアプリ
+* 動作が不完全
+* 地図が表示されない
+* 日本語では表示されるが、日本語入力に不具合。
+
+Update
+* IPアドレスから位置情報を求めるサービス（http://freegeoip.net/json/）が終了しているのでこの部分を外してGPSのみにする。
+* 地図表示で使っているLeaflet.jsのVersion up.
+
+task
+* whenの使い方を理解する。
+* Japanese IMEでの入力の不具合。
+
+
