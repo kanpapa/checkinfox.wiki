@@ -6,7 +6,7 @@ http://kanpapa.com/today/2015/01/fx0-foursquere-swarm.html
 ### Problem
 * 長期間メンテナンスがされていない
 * 動作が不完全
-* 地図が表示されない
+* 地図が表示されない( http://{s}.tile.cloudmade.com/ が403 Forbidden になってしまう。)
 * 日本語では表示されるが、日本語入力に不具合。
 
 ### Update
