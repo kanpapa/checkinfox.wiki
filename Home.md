@@ -13,7 +13,7 @@ http://kanpapa.com/today/2015/01/fx0-foursquere-swarm.html
 * IPアドレスから位置情報を求めるサービス（http://freegeoip.net/json/）が終了しているのでこの部分を外してGPSのみにする。
 * 地図表示で使っているLeaflet.jsのVersion up.
 
-### task
+### Task
 * whenの使い方を理解する。
 * Japanese IMEでの入力の不具合。
 
