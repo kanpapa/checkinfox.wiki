@@ -4,7 +4,7 @@ Welcome to the checkinfox wiki!
 http://kanpapa.com/today/2015/01/fx0-foursquere-swarm.html
 
 ### Problem
-* 古いアプリ
+* 長期間メンテナンスがされていない
 * 動作が不完全
 * 地図が表示されない
 * 日本語では表示されるが、日本語入力に不具合。
