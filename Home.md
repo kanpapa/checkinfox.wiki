@@ -12,9 +12,7 @@ http://kanpapa.com/today/2015/01/fx0-foursquere-swarm.html
 ### To Do
 * IPアドレスから位置情報を求めるサービス( http://freegeoip.net/json/ ）が動作していないようなのでこの部分を外してGPSのみにする。・・・今は動いているみたい。
 * 地図表示で使っているLeaflet.jsのVersion up. Leaflet.jsのサンプルプログラムを取り込んで地図を表示させる。
-
-### Task
 * whenの使い方を理解する。
-* Japanese IMEでの入力の不具合をどうするか。
+* Japanese IMEでの入力の不具合をどうするか。(入力した最初の1文字が勝手に確定されてしまう。）
 
 
