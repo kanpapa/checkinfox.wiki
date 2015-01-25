@@ -15,6 +15,6 @@ http://kanpapa.com/today/2015/01/fx0-foursquere-swarm.html
 
 ### Task
 * whenの使い方を理解する。
-* Japanese IMEでの入力の不具合。
+* Japanese IMEでの入力の不具合をどうするか。
 
 
