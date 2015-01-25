@@ -9,7 +9,7 @@ http://kanpapa.com/today/2015/01/fx0-foursquere-swarm.html
 * 地図が表示されない( http://{s}.tile.cloudmade.com/ が403 Forbidden になってしまう。)
 * 日本語では表示されるが、日本語入力に不具合。
 
-### Plan
+### To Do
 * IPアドレスから位置情報を求めるサービス( http://freegeoip.net/json/ ）が動作していないようなのでこの部分を外してGPSのみにする。・・・今は動いているみたい。
 * 地図表示で使っているLeaflet.jsのVersion up.
 
