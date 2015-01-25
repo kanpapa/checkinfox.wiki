@@ -10,7 +10,7 @@ http://kanpapa.com/today/2015/01/fx0-foursquere-swarm.html
 * 日本語では表示されるが、日本語入力に不具合。
 
 ### Update
-* IPアドレスから位置情報を求めるサービス（http://freegeoip.net/json/）が終了しているのでこの部分を外してGPSのみにする。
+* IPアドレスから位置情報を求めるサービス( http://freegeoip.net/json/ ）が動作していないようなのでこの部分を外してGPSのみにする。
 * 地図表示で使っているLeaflet.jsのVersion up.
 
 ### Task
